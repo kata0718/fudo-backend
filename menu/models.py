@@ -27,7 +27,7 @@ class CategoriaMenu(models.Model):
 
 
 class Plato(models.Model):
-    codigo = models.CharField(max_length=30, primary_key=True)
+    codigo = models.CharField(max_length=30, unique=True)
     nombre = models.CharField(max_length=100)
     descripcion = models.TextField(blank=True)
     precio = models.DecimalField(max_digits=10, decimal_places=2)
